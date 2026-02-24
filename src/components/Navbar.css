@@ -1,0 +1,112 @@
+:root {
+  --bg: #0f1724;
+}
+
+.navbar {
+  background: #0f1724;
+  color: white;
+}
+
+.nav-container {
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 0 16px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 3.125rem;
+  font-weight: 700;
+}
+
+.nav-desktop {
+  display: none;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.nav-link:hover {
+  color: #86efac;
+}
+
+.nav-link.active {
+  color: #4ade80;
+}
+
+.btn-logout {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-logout:hover {
+  background: #dc2626;
+}
+
+.mobile-toggle {
+  background: transparent;
+  border: none;
+  color: #e5e7eb;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.mobile-menu {
+  display: none;
+  padding: 0 16px 16px;
+}
+
+.mobile-menu.open {
+  display: block;
+}
+
+.mobile-links .nav-link,
+.mobile-links .btn-logout {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  text-align: left;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .nav-desktop {
+    display: flex;
+  }
+  .mobile-toggle,
+  .mobile-menu {
+    display: none;
+  }
+  .mobile-links .btn-logout {
+    width: auto;
+    margin-top: 0;
+  }
+}/*# sourceMappingURL=Navbar.css.map */
