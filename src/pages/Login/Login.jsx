@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import axios from "../../api/AxiosConfig";
 import "./Login.scss";
-// import { setCredentials } from "../store/authSlice"; // TODO: Import your auth action
+import { setCredentials } from "../../store/reducers/authSlice";
 
 const Login = () => {
   const [formData, setFormData] = useState({
@@ -23,6 +23,7 @@ const Login = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
+    console.log("Submitting login with:", { email, password });
 
     try {
       const response = await axios.post("/auth/user/login", {
@@ -30,9 +31,13 @@ const Login = () => {
         password,
       });
 
-      // dispatch(setCredentials(response.data)); // TODO: Dispatch login action to update Redux state
+      console.log("Login successful:", response.data.name);
+
+      dispatch(setCredentials({ ...response.data, user: response.data.name }));
+
       localStorage.setItem("token", response.data.token);
       navigate("/");
+      console.log("Navigating to home page");
     } catch (err) {
       setError(
         err.response?.data?.message ||

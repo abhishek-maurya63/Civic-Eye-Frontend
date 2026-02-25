@@ -1,0 +1,85 @@
+.issues-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.issues-page .issues-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.issues-page .issues-header h2 {
+  margin: 0;
+  color: #1f2937;
+}
+.issues-page .issues-header .btn-report {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.issues-page .issues-header .btn-report:hover {
+  background-color: #1d4ed8;
+}
+.issues-page .issues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.issues-page .issues-grid .issue-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+}
+.issues-page .issues-grid .issue-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.issues-page .issues-grid .issue-card .status-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.issues-page .issues-grid .issue-card .status-badge.status-open {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+.issues-page .issues-grid .issue-card .status-badge.status-progress {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+.issues-page .issues-grid .issue-card .status-badge.status-resolved {
+  background-color: #d1fae5;
+  color: #059669;
+}
+.issues-page .issues-grid .issue-card h3 {
+  margin: 0 0 0.5rem 0;
+  color: #111827;
+  padding-right: 80px;
+}
+.issues-page .issues-grid .issue-card .description {
+  color: #4b5563;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+.issues-page .issues-grid .issue-card .meta-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}/*# sourceMappingURL=Issues.css.map */

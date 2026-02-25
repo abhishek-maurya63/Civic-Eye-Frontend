@@ -1,0 +1,99 @@
+.issues-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .issues-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+
+    h2 {
+      margin: 0;
+      color: #1f2937;
+    }
+
+    .btn-report {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s;
+
+      &:hover {
+        background-color: #1d4ed8;
+      }
+    }
+  }
+
+  .issues-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+
+    .issue-card {
+      background: white;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e5e7eb;
+      transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+      position: relative;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .status-badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        font-size: 0.75rem;
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-weight: 600;
+        text-transform: uppercase;
+
+        &.status-open {
+          background-color: #fee2e2;
+          color: #dc2626;
+        }
+        &.status-progress {
+          background-color: #fef3c7;
+          color: #d97706;
+        }
+        &.status-resolved {
+          background-color: #d1fae5;
+          color: #059669;
+        }
+      }
+
+      h3 {
+        margin: 0 0 0.5rem 0;
+        color: #111827;
+        padding-right: 80px; // Space for badge
+      }
+
+      .description {
+        color: #4b5563;
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.5;
+      }
+
+      .meta-info {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        color: #9ca3af;
+      }
+    }
+  }
+}
